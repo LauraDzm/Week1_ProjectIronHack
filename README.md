@@ -32,12 +32,17 @@ S	✌️ Scissors
 Q	🚪 Quit the game
 Rock beats Scissors, Scissors beats Paper, and Paper beats Rock.
 The first player to reach 3 wins takes the tournament.
+
 🧩 Modules
+
 📦 Python modules used
+
 Module	What it is used for
 random	random.choice picks the computer's move.
 time	time.sleep adds a short pause before the computer's move is shown.
+
 🛠️ Functions
+
 Function	Description
 create_newgame()	Returns a new game_state dictionary with all counters at zero.
 player_choice()	Asks the player for an option and repeats the question until it is valid (P, S, R or Q).
@@ -45,7 +50,9 @@ computer_choice()	Returns a random option (P, S or R) for the computer.
 decide_round_winner(player, computer)	Compares both choices using rules and returns "player", "computer" or "tie".
 show_score(game_state)	Prints the current score of the player and the computer.
 play_tournament()	Main function: runs the rounds in a loop, updates the score and ends the game when someone reaches 3 wins or the player quits.
+
 🗂️ Data structures
+
 rules: dictionary that says which option beats which ({"P": "R", "R": "S", "S": "P"}).
 game_state: dictionary that keeps track of the game: round, gamer_wins, machine_wins and game_over.
 🚀 How to Run
@@ -53,7 +60,9 @@ Make sure you have Python 3 and Jupyter installed.
 Open main.ipynb in Jupyter.
 Choose Kernel > Restart & Run All (the last cell calls play_tournament() and starts the game).
 Play by typing your choices in the input box that appears under the last cell.
+
 💡 Possible Improvements
+
 Add an introduction message ("Are you ready?") and a "Play again?" option.
 Add an extra option beyond Rock, Paper and Scissors.
 Build the list of valid options directly from the rules dictionary using a list comprehension.
